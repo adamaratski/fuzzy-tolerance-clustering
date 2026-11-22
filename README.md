@@ -4,8 +4,8 @@
 
 Reference implementations of the heuristic possibilistic clustering algorithms of
 D. A. Viattchenin (D-AFC family). This repository accompanies the monograph
-*Fuzzy Tolerance Clustering: Theory, Algorithms, and
-Implementations* (A. Damaratski, 2026). The reproduction tables, the timing tables and the
+*Possibilistic Clustering with Fuzzy Tolerance Relations:
+The Heuristic Approach of Dmitri A. Viattchenin* (A. Damaratski, 2026). The reproduction tables, the timing tables and the
 figures of the book are recomputed from the data sets here by the scripts described below.
 
 The book covers the mathematics, the algorithms and the computational techniques.

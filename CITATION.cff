@@ -24,7 +24,7 @@ keywords:
   - D-AFC
 preferred-citation:
   type: book
-  title: "Fuzzy Tolerance Clustering: Theory, Algorithms, and Implementations"
+  title: "Possibilistic Clustering with Fuzzy Tolerance Relations: The Heuristic Approach of Dmitri A. Viattchenin"
   authors:
     - family-names: Damaratski
       given-names: Aliaksandr

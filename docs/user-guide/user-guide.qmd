@@ -30,8 +30,8 @@ format:
 
 The workbench is the desktop application of the *fuzzy-tolerance-clustering*
 project. It runs the possibilistic clustering algorithms of D. A. Viattchenin's
-D-AFC family — the algorithms described in the book *Fuzzy Tolerance Clustering:
-Theory, Algorithms, and Implementations* — on your own data, shows the tolerance
+D-AFC family — the algorithms described in the book *Possibilistic Clustering with Fuzzy Tolerance Relations:
+The Heuristic Approach of Dmitri A. Viattchenin* — on your own data, shows the tolerance
 relation, the allotments and the validity indices, and turns a clustering
 solution into a fuzzy inference system.
 

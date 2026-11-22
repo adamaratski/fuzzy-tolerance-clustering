@@ -9,8 +9,8 @@
 %
 % and in the accompanying book
 %
-%   Damaratski, A. "Fuzzy Tolerance Clustering: Theory, Algorithms, and
-%   Implementations", 2026.
+%   Damaratski, A. "Possibilistic Clustering with Fuzzy Tolerance Relations:
+%   The Heuristic Approach of Dmitri A. Viattchenin", 2026.
 %
 % The functions follow the statements of the algorithms and favour clarity
 % over speed: they are meant for small data and for checking results by hand.
