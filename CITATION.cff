@@ -4,8 +4,8 @@ title: "fuzzy-tolerance-clustering: reference implementations of possibilistic c
 authors:
   - family-names: Damaratski
     given-names: Aliaksandr
-version: 1.1.0
-date-released: 2026-11-11
+version: 1.2.0
+date-released: 2026-12-08
 doi: 10.5281/zenodo.24131773
 identifiers:
   - type: doi

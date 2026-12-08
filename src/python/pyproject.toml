@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fuzzy-tolerance-clustering"
-version = "1.2.0.dev0"
+version = "1.2.0"
 description = "Heuristic possibilistic clustering on fuzzy tolerance relations (the D-AFC family of D. A. Viattchenin)"
 readme = "README.md"
 requires-python = ">=3.10"

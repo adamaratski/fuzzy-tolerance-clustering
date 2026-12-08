@@ -1,5 +1,5 @@
 % VFC toolbox: heuristic possibilistic clustering on fuzzy tolerance relations
-% Version 1.1
+% Version 1.2
 %
 % Plain MATLAB / GNU Octave functions for the direct clustering algorithms
 % described in

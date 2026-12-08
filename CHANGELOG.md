@@ -1,6 +1,6 @@
 # Changes
 
-## Unreleased
+## 1.2.0
 
 Python package
 - **Python package `vfc`** ([`src/python`](src/python), Python 3.10 or later, NumPy only): the

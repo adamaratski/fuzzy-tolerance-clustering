@@ -2,7 +2,7 @@
 
   <!-- Metadata shared by every project of the solution. -->
   <PropertyGroup>
-    <Version>1.1.0</Version>
+    <Version>1.2.0</Version>
     <Authors>Aliaksandr Damaratski</Authors>
     <Copyright>Copyright © Aliaksandr Damaratski</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>

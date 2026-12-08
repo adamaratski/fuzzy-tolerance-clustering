@@ -95,7 +95,7 @@ from .validation import (
     select_max_size,
 )
 
-__version__ = "1.2.0.dev0"
+__version__ = "1.2.0"
 
 __all__ = [
     "F1",
