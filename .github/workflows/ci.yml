@@ -30,3 +30,24 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends octave
       - name: Tests of the MATLAB toolbox
         run: octave --no-gui --eval "run('src/matlab/tests/run_tests.m')"
+
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install the package
+        run: python -m pip install -e "src/python[dev]"
+      - name: Style
+        working-directory: src/python
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests of the Python package
+        working-directory: src/python
+        run: python -m pytest -q

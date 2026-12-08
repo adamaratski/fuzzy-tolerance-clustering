@@ -1,0 +1,188 @@
+"""Heuristic possibilistic clustering on fuzzy tolerance relations.
+
+The algorithms are those of D. A. Viattchenin's heuristic approach: a fuzzy cluster is the
+neighbourhood of a typical point in a fuzzy tolerance at a threshold α, and an allotment is a
+family of such clusters that covers the objects.
+
+>>> import vfc
+>>> tolerance = vfc.build_tolerance(data, distance="squared-euclidean", normalization="max")
+>>> principal = vfc.dpafc(tolerance).best
+"""
+
+from . import applications, inference, io, uncertain
+from .applications import (
+    analyze_preferences,
+    cluster_large_data,
+    load_preference_relations,
+    reduce_and_cluster,
+    reduce_attributes,
+)
+from .closure import OpeningMerge, max_min_closure, transitive_opening, transitive_opening_merges
+from .criteria import F1, F2, Criterion
+from .intuitionistic import (
+    IntuitionisticData,
+    IntuitionisticTolerance,
+    daifc,
+    dpaifc,
+    dpaifc_tc,
+    intuitionistic_closure,
+    intuitionistic_tolerance,
+    load_intuitionistic_data,
+    load_intuitionistic_tolerance,
+    parse_intuitionistic_data,
+)
+from .prototype import (
+    DendrogramNode,
+    Hierarchy,
+    allotments_of_level,
+    alpha_classes,
+    dafc_taga,
+    dafc_tc,
+    dafc_to,
+    dpafc_taga,
+    dpafc_tc,
+    dpafc_to,
+    hafc_taga,
+    hafc_tc,
+)
+from .relational import UNBOUNDED, dafc, dafc_u, dpafc
+from .results import Allotment, Ranking, SearchStats, ThresholdPair
+from .supervision import (
+    Label,
+    SupervisedPartition,
+    TypicalPointClassification,
+    assign_classes,
+    classify_by_typical_points,
+    dafc_ps,
+    daifc_ps,
+    supervised_fuzzy_c_means,
+)
+from .taga import TransitiveApproximation, relation_distance, transitive_approximation
+from .tolerance import (
+    alpha_levels,
+    as_tolerance,
+    build_tolerance,
+    leap_level,
+    normalize,
+    pairwise_distances,
+    quantize,
+    snap_levels,
+)
+from .uncertain import (
+    AsymmetricProximity,
+    FuzzyNumberData,
+    IntervalData,
+    ThreeWayData,
+    asymmetric_tolerance,
+    fuzzy_number_tolerance,
+    interval_stability,
+    interval_tolerance,
+    load_asymmetric,
+    load_fuzzy_number_data,
+    load_interval_data,
+    load_three_way_data,
+    plausible_cluster_counts,
+    select_project_paths,
+    stable_structure,
+    three_way_tolerance,
+)
+from .validation import (
+    allotment_measures,
+    cluster_count_bounds,
+    cluster_count_possibility,
+    external_validation,
+    least_max_size,
+    select_max_size,
+)
+
+__version__ = "1.2.0.dev0"
+
+__all__ = [
+    "F1",
+    "F2",
+    "UNBOUNDED",
+    "Allotment",
+    "AsymmetricProximity",
+    "Criterion",
+    "DendrogramNode",
+    "FuzzyNumberData",
+    "Hierarchy",
+    "IntervalData",
+    "IntuitionisticData",
+    "IntuitionisticTolerance",
+    "Label",
+    "OpeningMerge",
+    "Ranking",
+    "SearchStats",
+    "SupervisedPartition",
+    "ThreeWayData",
+    "ThresholdPair",
+    "TransitiveApproximation",
+    "TypicalPointClassification",
+    "allotment_measures",
+    "allotments_of_level",
+    "alpha_classes",
+    "alpha_levels",
+    "analyze_preferences",
+    "applications",
+    "as_tolerance",
+    "assign_classes",
+    "asymmetric_tolerance",
+    "build_tolerance",
+    "classify_by_typical_points",
+    "cluster_count_bounds",
+    "cluster_count_possibility",
+    "cluster_large_data",
+    "dafc",
+    "dafc_ps",
+    "dafc_taga",
+    "dafc_tc",
+    "dafc_to",
+    "dafc_u",
+    "daifc",
+    "daifc_ps",
+    "dpafc",
+    "dpafc_taga",
+    "dpafc_tc",
+    "dpafc_to",
+    "dpaifc",
+    "dpaifc_tc",
+    "external_validation",
+    "fuzzy_number_tolerance",
+    "hafc_taga",
+    "hafc_tc",
+    "inference",
+    "interval_stability",
+    "interval_tolerance",
+    "intuitionistic_closure",
+    "intuitionistic_tolerance",
+    "io",
+    "leap_level",
+    "least_max_size",
+    "load_asymmetric",
+    "load_fuzzy_number_data",
+    "load_interval_data",
+    "load_intuitionistic_data",
+    "load_intuitionistic_tolerance",
+    "load_preference_relations",
+    "load_three_way_data",
+    "max_min_closure",
+    "normalize",
+    "pairwise_distances",
+    "parse_intuitionistic_data",
+    "plausible_cluster_counts",
+    "quantize",
+    "reduce_and_cluster",
+    "reduce_attributes",
+    "relation_distance",
+    "select_max_size",
+    "select_project_paths",
+    "snap_levels",
+    "stable_structure",
+    "supervised_fuzzy_c_means",
+    "three_way_tolerance",
+    "transitive_approximation",
+    "transitive_opening",
+    "transitive_opening_merges",
+    "uncertain",
+]

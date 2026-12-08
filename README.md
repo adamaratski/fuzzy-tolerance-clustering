@@ -23,7 +23,7 @@ screenshots) explains it screen by screen; its source is [`docs/user-guide`](doc
 | Benchmarks of the computational chapter | [`src/dotnet/bench`](src/dotnet/bench), results in [`results/performance`](results/performance) | complete |
 | Figures of the book | [`src/dotnet/tools/Math.Fuzzy.Figures`](src/dotnet/tools/Math.Fuzzy.Figures) | complete |
 | MATLAB / GNU Octave toolbox `+vfc` | [`src/matlab`](src/matlab) | relational, closure-based and hierarchical algorithms, for small data |
-| Python package | [`src/python`](src/python) | planned |
+| Python package `vfc` with the command-line tool `vfc` | [`src/python`](src/python) | complete; single-threaded search, for small and medium data |
 | Data sets | [`datasets/`](datasets/) ([description](datasets/README.md)) | — |
 
 ## Algorithms
@@ -406,7 +406,33 @@ bound on the intersections (`vfc.dpafc` with `opts.max_power`).
 
 ## Python
 
-Planned ([`src/python`](src/python)). The package will mirror the .NET library's API.
+The package `vfc` ([`src/python`](src/python), Python 3.10 or later, NumPy only) has the
+algorithms of the .NET library as plain functions over NumPy arrays and gives the same results:
+its tests recompute the runs archived in [`results/reproduction`](results/reproduction).
+
+```bash
+python -m pip install -e src/python
+```
+
+```python
+import vfc
+
+data = vfc.io.load_data("datasets/sneath_sokal.csv")
+tolerance = vfc.build_tolerance(data.values, distance="squared-euclidean", normalization="max")
+principal = vfc.dpafc(tolerance).best      # four clusters at alpha = 0.91319
+print(principal.alpha, principal.centers, principal.sizes)
+```
+
+The command-line tool `vfc` takes the commands and options of `mfuzzy`:
+
+```bash
+vfc cluster --algorithm dpafc --input datasets/sneath_sokal.csv --distance squared-euclidean --normalize max
+```
+
+The search is single-threaded Python: D-AFC(3) on the Iris data takes about ten seconds, and
+runs that relax the separation of the clusters many times over on a few hundred objects take
+hours; use the .NET library for those. The modules, more examples and the tests are described
+in the [README of the package](src/python/README.md).
 
 ## Citing and license
 

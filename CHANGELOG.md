@@ -1,5 +1,26 @@
 # Changes
 
+## Unreleased
+
+Python package
+- **Python package `vfc`** ([`src/python`](src/python), Python 3.10 or later, NumPy only): the
+  algorithms of the .NET library as plain functions over NumPy arrays. Relational algorithms
+  (D-AFC(c), D-PAFC, D-AFC(u)), the closure, TAGA and opening families with the hierarchical
+  variants, intuitionistic fuzzy data with the order-free scan, partial supervision,
+  interval-valued, fuzzy-number, three-way and asymmetric data, attribute reduction, large data,
+  fuzzy preference relations, validity measures and external indices, the bounds of the number
+  of clusters and the choice of the largest cluster size, fuzzy inference systems with rule
+  extraction.
+- The results are those of the .NET library: the tests recompute the runs archived in
+  `results/reproduction` and compare thresholds, typical points, clusters, values of the
+  criterion, validity measures and external indices. The k-means partition of large data is the
+  same for the same seed. Rule bases saved as JSON are read by either implementation.
+- Command-line tool `vfc` (`python -m vfc`) with the commands and options of `mfuzzy`.
+- The combination search is single-threaded Python: D-AFC(3) on the Iris data takes about ten
+  seconds; for runs that relax the separation many times over on a few hundred objects use
+  the .NET library.
+- The package is tested on every push (Python 3.10 and 3.13).
+
 ## 1.1.0
 
 Algorithms
